@@ -202,6 +202,25 @@ async function deleteTask(id) {
     }
 }
 
+const themeToggle = document.getElementById('themeToggle');
+const savedTheme = localStorage.getItem('themePreference');
+
+if (savedTheme === 'dark') {
+    document.body.classList.add('dark');
+    themeToggle.textContent = 'Light Mode';
+}
+
+themeToggle.addEventListener('click', function() {
+    document.body.classList.toggle('dark');
+    if (document.body.classList.contains('dark')) {
+        localStorage.setItem('themePreference', 'dark');
+        themeToggle.textContent = 'Light Mode';
+    } else {
+        localStorage.setItem('themePreference', 'light');
+        themeToggle.textContent = 'Dark Mode';
+    }
+});
+
 function setupNavigation() {
     const navLinks = document.querySelectorAll('.nav-type');
     navLinks.forEach(link => {

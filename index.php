@@ -10,7 +10,8 @@
 </head>
 <body>
     <header>
-        <h1>Todo App</h1>   
+        <h1>Todo App</h1> 
+        <button id="themeToggle" class="btn-theme" aria-label="Ganti Tema">Dark Mode</button>  
     </header>
     <div class="container">
         <?php include 'navibar.php'; ?>

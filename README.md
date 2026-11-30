@@ -2,19 +2,27 @@
 
 # Identitas
 
-Nama : Ahmad Rafli Syarif Attallah
-NRP : 5025251111
-Kelas : Pemrograman Web (A)
+Nama : Ahmad Rafli Syarif Attallah<br>
+NRP : 5025251111<br>
+Kelas : Pemrograman Web (A)<br>
 
 # Deskripsi
-Website ToDo List sederhana sebagai penerapan dari HTML dan CSS. Website ini menggunakan beberapa HTML semantic element seperti heaader, main, aside, dan footer. Adapun fitur yang terdapat pada website ini adalah menambahkan task dan menandai task yang sudah dikerjakan tapi masih menggunakan data statis. Web ini dapat digunakan di dekstop maupun mobile.
+# [E07] The Surface Realm — Web Deployment
 
-- Tampilan Dekstop
-<img width="1919" height="1020" alt="image" src="https://github.com/user-attachments/assets/c345268e-248d-4d09-b22f-58c7f04774f7" />
+## Informasi Deployment
+- **Live URL (HTTPS):** https://username.alwaysdata.net
+- **Jenis Hosting:** PaaS / Managed Cloud Hosting (AlwaysData)
+- **Web Server & Database:** Apache + PHP 8.2 (`mysqli`) + MySQL
 
-- Tampilan Mobile
-<img width="339" height="725" alt="image" src="https://github.com/user-attachments/assets/fa09fb5e-3402-429e-825b-1f08030076eb" />
-<img width="340" height="710" alt="image" src="https://github.com/user-attachments/assets/ef1e9e25-35b4-4947-ba1a-a47c71cdfb1a" />
-
-Link
-https://if-pemrograman-web-a.github.io/5025251111_Todo-App/
+## Langkah-Langkah Deployment
+1. **Persiapan Kode & Environment:**
+   - Memisahkan kredensial database ke dalam file `.env` dan menambahkan `.env` ke `.gitignore`.
+   - Menyediakan template `.env.example` pada repositori.
+2. **Export & Import Database:**
+   - Melakukan export struktur dan data awal dari database lokal ke file `todo_app.sql`.
+   - Membuat database dan user khusus di server hosting, lalu mengimpor `todo_app.sql` melalui phpMyAdmin.
+3. **Upload Aplikasi & Konfigurasi Produksi:**
+   - Mengunggah seluruh file frontend, `api/tasks.php`, dan aset PWA ke direktori root web server (`www/`).
+   - Membuat file `.env` khusus produksi di server dengan `APP_ENV=production` dan `APP_DEBUG=false`.
+4. **Verifikasi HTTPS & API:**
+   - Memastikan sertifikat SSL/TLS aktif sehingga aplikasi dapat diakses melalui protokol `https://` serta seluruh endpoint REST API (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`) berjalan normal.
