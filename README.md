@@ -10,7 +10,7 @@ Kelas : Pemrograman Web (A)<br>
 # [E07] The Surface Realm — Web Deployment
 
 ## Informasi Deployment
-- **Live URL (HTTPS):** [https://username.alwaysdata.net](https://ahmadrafli.alwaysdata.net/)
+- **Live URL (HTTPS):** [https://ahmadrafli.alwaysdata.net](https://ahmadrafli.alwaysdata.net/)
 - **Jenis Hosting:** PaaS / Managed Cloud Hosting (AlwaysData)
 - **Web Server & Database:** Apache + PHP 8.2 (`mysqli`) + MySQL
 
