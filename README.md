@@ -10,7 +10,7 @@ Kelas : Pemrograman Web (A)<br>
 # [E07] The Surface Realm — Web Deployment
 
 ## Informasi Deployment
-- **Live URL (HTTPS):** https://username.alwaysdata.net
+- **Live URL (HTTPS):** [https://username.alwaysdata.net](https://ahmadrafli.alwaysdata.net/)
 - **Jenis Hosting:** PaaS / Managed Cloud Hosting (AlwaysData)
 - **Web Server & Database:** Apache + PHP 8.2 (`mysqli`) + MySQL
 
@@ -24,5 +24,5 @@ Kelas : Pemrograman Web (A)<br>
 3. **Upload Aplikasi & Konfigurasi Produksi:**
    - Mengunggah seluruh file frontend, `api/tasks.php`, dan aset PWA ke direktori root web server (`www/`).
    - Membuat file `.env` khusus produksi di server dengan `APP_ENV=production` dan `APP_DEBUG=false`.
-4. **Verifikasi HTTPS & API:**
-   - Memastikan sertifikat SSL/TLS aktif sehingga aplikasi dapat diakses melalui protokol `https://` serta seluruh endpoint REST API (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`) berjalan normal.
+
+<img width="1907" height="1004" alt="image" src="https://github.com/user-attachments/assets/b1e4e399-a37a-4248-8d60-e9cd236978eb" />
